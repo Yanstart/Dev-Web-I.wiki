@@ -1,3 +1,19 @@
+À l’aide du langage entité-association, on vous demande de modéliser conceptuellement la base de données nécessaire à l’implémentation d’un système d’information respectant le domaine d’application suivant.
+Une importante entreprise de la région namuroise, répartie en plusieurs unités d’établissements, toutes implantées géographiquement sur des communes différentes, dispose d'un comité des évènements (CE) avec un service (petite-)enfance qui gère, entre autre, les cadeaux de Saint-Nicolas ainsi que stages dans des centres de vacances qui sont destinés aux enfants du personnel de l’entreprise.
+
+Le processus de gestion des cadeaux de Saint-Nicolas comporte les étapes suivantes.
+1.	Le CE sélectionne en cours d'année un certain nombre de jouets ou cadeaux divers, auprès de plusieurs fournisseurs, et édite un catalogue qui est mis à disposition des salariés.
+2.	Quelques mois avant Saint-Nicolas, le CE expédie à chaque parent salarié de l'entreprise un bulletin de réservation pour chacun des enfants. Ce bulletin de réservation est renvoyé par un des parents au CE avec le choix du cadeau. Après réception de toutes les réponses, le CE effectue les commandes aux fournisseurs. Il établit également un chiffrage prévisionnel du coût de ces cadeaux.
+3.	Quelques jours avant Saint-Nicolas, les cadeaux sont répartis, pour la distribution, dans les différentes permanences du CE au sein de chaque unité d’établissement. Le salarié se rend alors dans la permanence de son établissement pour prendre possession des cadeaux choisis, avec ou sans son enfant.
+Il faut souligner que certains couples sont tous deux salariés dans l'entreprise, auquel cas l'enfant ne reçoit qu'un seul cadeau, au titre d'un des deux parents. Toutefois, il est utile d'identifier les couples dans le système d’information pour faciliter la distribution des cadeaux le moment venu.
+
+En ce qui concerne la gestion du centre de vacances pour enfants, il faut permettre de supporter avec le système d’information la réalisation des tâches suivantes. Au printemps, le CE édite un bulletin de réservation qui est envoyé aux parents. Le bulletin de réservation est renvoyé au CE avec le choix du mois et du lieu de vacances (mer, montagne ou campagne), qui sont codifiés (‘MER’, ‘MON’, ‘CAM’). Chaque enfant a théoriquement droit à un séjour. Le CE, qui dispose de plusieurs centres de vacances, effectue ensuite la répartition des enfants en fonction du choix du lieu et du mois ainsi que de la tranche d'âge de l'enfant.
+La réservation définitive est renvoyée aux parents avec la facturation du séjour, calculée en fonction du tarif du centre choisi et de la tranche d'imposition des parents qui détermine éventuellement un abattement. Il est important de savoir que le paiement est réalisé grâce à une communication structurée. Il faut aussi souligner que le tarif est de 50% à partir du 3e enfant d’une même famille.
+
+
+
+
+
 ### Modélisation EA de la Base de Données
 
 Pour modéliser conceptuellement la base de données décrite dans le scénario donné, nous allons identifier les entités, les associations, les attributs et les cardinalités. Nous allons utiliser le langage Entité-Association (EA) pour représenter la structure de la base de données.
