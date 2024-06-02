@@ -1,4 +1,4 @@
-	Transformez le schéma Entité-Association suivant en schéma relationnel. Identifiez clairement les tables, les colonnes, les types de clés et leurs relations, et les contraintes d’intégrité
+Transformez le schéma Entité-Association suivant en schéma relationnel. Identifiez clairement les tables, les colonnes, les types de clés et leurs relations, et les contraintes d’intégrité
 
 ![image](https://github.com/Yanstart/Dev-Web-I/assets/67079434/bae126da-6f99-4c31-af51-24bfdad0b26d)
 
